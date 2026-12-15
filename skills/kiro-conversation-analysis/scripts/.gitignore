@@ -1,0 +1,6 @@
+# UV creates these when the package is run; not part of the source.
+.venv/
+.pytest_cache/
+.hypothesis/
+__pycache__/
+*.pyc

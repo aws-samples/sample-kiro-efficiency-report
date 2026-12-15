@@ -1,0 +1,26 @@
+{"id":"m01","timestamp":"2026-08-01T10:00:00.000Z","payload":{"type":"tombstone","kind":"summarization","effectiveFromMessageId":"m00","metadata":{"truncatedMessageCount":5,"truncatedAt":"2026-08-01T09:59:00.000Z"}}}
+{"id":"m02","timestamp":"2026-08-01T10:00:01.000Z","payload":{"type":"user","content":"Run the first task"}}
+{"id":"m03","timestamp":"2026-08-01T10:00:02.000Z","payload":{"type":"turn_start","executionId":"exec-A"}}
+{"id":"m04","timestamp":"2026-08-01T10:00:03.000Z","payload":{"type":"steering_inclusion","documents":["file:///tmp/contract-workspace/.kiro/steering/a.md"],"executionId":"exec-A"}}
+{"id":"m05","timestamp":"2026-08-01T10:00:04.000Z","payload":{"type":"assistant","content":"I'll start the first task now.","operationType":"Say","executionId":"exec-A"}}
+{"id":"m06","timestamp":"2026-08-01T10:00:05.000Z","payload":{"type":"session_metadata","key":"contextUsage","value":{"usagePercentage":12.5},"executionId":"exec-A"}}
+{"id":"m07","timestamp":"2026-08-01T10:00:06.000Z","payload":{"type":"tool_call","toolCallId":"tc-1","toolName":"task_status","args":{},"status":"completed","kind":"other","actionType":"task_status","title":"task_status","executionId":"exec-A"}}
+{"id":"m08","timestamp":"2026-08-01T10:00:07.000Z","payload":{"type":"tool_result","toolCallId":"tc-1","content":"{}","success":true,"durationMs":5,"executionId":"exec-A"}}
+{"id":"m09","timestamp":"2026-08-01T10:00:08.000Z","payload":{"type":"pending_interaction","interactionType":"tool_approval","toolCallId":"tc-2","question":"Allow read_file?","options":[{"optionId":"accept","name":"Allow","kind":"allow_once"}],"executionId":"exec-A"}}
+{"id":"m10","timestamp":"2026-08-01T10:00:09.000Z","payload":{"type":"interaction_resolved","toolCallId":"tc-2","outcome":"selected","selectedOption":"accept","executionId":"exec-A"}}
+{"id":"m11","timestamp":"2026-08-01T10:00:10.000Z","payload":{"type":"sub_agent_start","parentExecutionId":"exec-A","subSessionId":"sub-good","subAgentName":"spec-task-execution","prompt":"Task 1.1: Do the good thing","explanation":"dispatch good"}}
+{"id":"m12","timestamp":"2026-08-01T10:00:20.000Z","payload":{"type":"sub_agent_complete","parentExecutionId":"exec-A","subSessionId":"sub-good","status":"success","response":"Task 1.1 complete. Did the good thing."}}
+{"id":"m13","timestamp":"2026-08-01T10:00:21.000Z","payload":{"type":"sub_agent_start","parentExecutionId":"exec-A","subSessionId":"sub-bad","subAgentName":"spec-task-execution","prompt":"Task 1.2: Do the risky thing","explanation":"dispatch bad"}}
+{"id":"m14","timestamp":"2026-08-01T10:00:35.000Z","payload":{"type":"sub_agent_complete","parentExecutionId":"exec-A","subSessionId":"sub-bad","status":"error","response":"","errorMessage":"Sub-agent timed out after 3600000ms and was aborted."}}
+{"id":"m15","timestamp":"2026-08-01T10:00:36.000Z","payload":{"type":"ContextualHookInvoked","hookId":"/tmp/contract-workspace/.kiro/hooks/h.json#hook-0","operationId":"op-1","name":"Sample Hook","hookActionType":"askAgent","status":"completed","executionId":"exec-A"}}
+{"id":"m16","timestamp":"2026-08-01T10:00:37.000Z","payload":{"type":"usage_summary","promptTurnSummaries":[{"unit":"credit","unitPlural":"credits","usage":100.5,"usedTools":["task_status","read_file"]}],"elapsedTime":37000,"requestIds":["r1"],"status":"success","executionId":"exec-A"}}
+{"id":"m17","timestamp":"2026-08-01T10:00:38.000Z","payload":{"type":"turn_end","stopReason":"end_turn","executionId":"exec-A"}}
+{"id":"m18","timestamp":"2026-08-01T10:00:39.000Z","payload":{"type":"session_event","category":"session_pause","context":{"executionId":"exec-A","status":"success"}}}
+{"id":"m19","timestamp":"2026-08-01T10:10:00.000Z","payload":{"type":"user","content":"Now run the second task"}}
+{"id":"m20","timestamp":"2026-08-01T10:10:01.000Z","payload":{"type":"turn_start","executionId":"exec-B"}}
+{"id":"m21","timestamp":"2026-08-01T10:10:02.000Z","payload":{"type":"assistant","content":"Working on the second task.","operationType":"Say","executionId":"exec-B"}}
+{"id":"m22","timestamp":"2026-08-01T10:10:03.000Z","payload":{"type":"session_metadata","key":"contextUsage","value":{"usagePercentage":47.8},"executionId":"exec-B"}}
+{"id":"m23","timestamp":"2026-08-01T10:10:04.000Z","payload":{"type":"tool_call","toolCallId":"tc-3","toolName":"execute_bash","args":{"command":"false"},"status":"completed","kind":"other","actionType":"execute_bash","title":"execute_bash","executionId":"exec-B"}}
+{"id":"m24","timestamp":"2026-08-01T10:10:05.000Z","payload":{"type":"tool_result","toolCallId":"tc-3","content":"command failed with exit 1","success":false,"durationMs":12,"executionId":"exec-B"}}
+{"id":"m25","timestamp":"2026-08-01T10:10:06.000Z","payload":{"type":"usage_summary","promptTurnSummaries":[{"unit":"credit","unitPlural":"credits","usage":50.25,"usedTools":["execute_bash"]}],"elapsedTime":6000,"requestIds":["r2"],"status":"success","executionId":"exec-B"}}
+{"id":"m26","timestamp":"2026-08-01T10:10:07.000Z","payload":{"type":"turn_end","stopReason":"end_turn","executionId":"exec-B"}}

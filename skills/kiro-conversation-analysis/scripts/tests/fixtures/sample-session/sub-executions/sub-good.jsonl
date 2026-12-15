@@ -1,0 +1,5 @@
+{"id":"g1","timestamp":"2026-08-01T10:00:11.000Z","payload":{"type":"steering_inclusion","documents":["file:///tmp/contract-workspace/.kiro/steering/a.md"],"executionId":"exec-A","subExecutionId":"sub-good"}}
+{"id":"g2","timestamp":"2026-08-01T10:00:12.000Z","payload":{"type":"assistant","content":"Reading the file to do the good thing.","operationType":"Say","executionId":"exec-A","subExecutionId":"sub-good"}}
+{"id":"g3","timestamp":"2026-08-01T10:00:13.000Z","payload":{"type":"tool_call","toolCallId":"g-tc-1","toolName":"read_file","args":{"path":"/tmp/contract-workspace/a.py"},"status":"approved","kind":"read","actionType":"read_files","title":"Read File","executionId":"exec-A","subExecutionId":"sub-good"}}
+{"id":"g4","timestamp":"2026-08-01T10:00:14.000Z","payload":{"type":"tool_result","toolCallId":"g-tc-1","content":"print('hello')","success":true,"durationMs":3,"executionId":"exec-A","subExecutionId":"sub-good"}}
+{"id":"g5","timestamp":"2026-08-01T10:00:30.000Z","payload":{"type":"assistant","content":"Done with the good task.","operationType":"Say","executionId":"exec-A","subExecutionId":"sub-good"}}

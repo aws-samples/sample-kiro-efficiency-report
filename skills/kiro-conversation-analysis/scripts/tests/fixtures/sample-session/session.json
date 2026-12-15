@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_contract-0000-1111-2222-333344445555",
+  "title": "Contract Fixture — sample session",
+  "agentMode": "spec",
+  "workspacePaths": [
+    "/tmp/contract-workspace"
+  ],
+  "rootPaths": [
+    "/tmp/contract-workspace"
+  ],
+  "createdAt": "2026-08-01T10:00:00.000Z",
+  "lastModifiedAt": "2026-08-01T10:30:00.000Z",
+  "modelId": "auto",
+  "autopilot": true,
+  "status": "idle",
+  "description": "A minimal fixture exercising every payload type the reader must handle."
+}
